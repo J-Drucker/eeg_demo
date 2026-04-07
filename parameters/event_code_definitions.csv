@@ -1,0 +1,12 @@
+code,description
+8,frequent
+9,rare
+11,eyes_open_start
+12,eyes_open_stop
+13,eyes_closed_start
+14,eyes_closed_stop
+62,exp_start
+63,exp_stop
+2,TTL
+4,TTL
+6,TTL

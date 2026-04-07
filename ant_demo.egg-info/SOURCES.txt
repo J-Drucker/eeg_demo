@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+setup.py
+ant_demo/__init__.py
+ant_demo/ant_demo_psychopy.py
+ant_demo/gui.py
+ant_demo.egg-info/PKG-INFO
+ant_demo.egg-info/SOURCES.txt
+ant_demo.egg-info/dependency_links.txt
+ant_demo.egg-info/requires.txt
+ant_demo.egg-info/top_level.txt
+tests/test_basic.py
